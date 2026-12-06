@@ -11,19 +11,6 @@ This is an evolving project, and the current implementation is only the starting
 
 ---
 
-## Why I Started ADAPT-X
-
-ADAPT-X originally started as a mini-project during my first year of Master's studies. I wanted to explore the intersection of cybersecurity and machine learning, with a particular interest in understanding attacker behavior through honeypot data.
-
-The initial version gave me an opportunity to experiment with the idea and build a first implementation. Later, I decided to come back to it, revisit the original work, improve the code structure, make some changes, and add features such as Docker support.
-
-I eventually decided to publish it on GitHub because I see more potential in this idea than what the initial mini-project could cover.
-
-I don't want to treat ADAPT-X as a finished project. I want to keep developing it, experiment with different approaches, work with larger datasets, and gradually turn it into something more advanced.
-
-For now, I am focusing on building a solid foundation and understanding the strengths and limitations of each component before moving towards a more ambitious architecture.
-
----
 
 ## How ADAPT-X Works
 
